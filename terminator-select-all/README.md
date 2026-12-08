@@ -50,6 +50,9 @@ the menu differently), the entry goes to the bottom of the menu instead, next to
 
 ## Tested
 
-On Ubuntu 24.04 with Terminator 2.1.3 (the Ubuntu package), on a virtual display: Terminator's own menu code
-built the menu with the plugin enabled, Select All came right after Paste, and clicking it selected the terminal
-text. Not yet tried by hand on the desktop.
+By hand on 2026-12-08, on the Ubuntu 24.04 desktop: Select All shows right below Paste, and clicking it selects
+the terminal text.
+
+Before that, it'd only been checked on a virtual display, on Ubuntu 24.04 with Terminator 2.1.3 (the Ubuntu
+package): Terminator's own menu code built the menu with the plugin enabled, Select All came right after Paste, and
+clicking it selected the terminal text.
